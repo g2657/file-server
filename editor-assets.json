@@ -1,5 +1,93 @@
 [
   {
+    "id": "officialAfterimage",
+    "name": "残影",
+    "type": "effect",
+    "cover": "/assets/cover/officialAfterimage.webp",
+    "url": "/assets/effect/officialAfterimage.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialGlitch",
+    "name": "故障",
+    "type": "effect",
+    "cover": "/assets/cover/officialGlitch.webp",
+    "url": "/assets/effect/officialGlitch.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialHalftone",
+    "name": "半色调",
+    "type": "effect",
+    "cover": "/assets/cover/officialHalftone.webp",
+    "url": "/assets/effect/officialHalftone.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialRgbShift",
+    "name": "色差",
+    "type": "effect",
+    "cover": "/assets/cover/officialRgbShift.webp",
+    "url": "/assets/effect/officialRgbShift.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialFilm",
+    "name": "胶片颗粒",
+    "type": "effect",
+    "cover": "/assets/cover/officialFilm.webp",
+    "url": "/assets/effect/officialFilm.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSepia",
+    "name": "怀旧色调",
+    "type": "effect",
+    "cover": "/assets/cover/officialSepia.webp",
+    "url": "/assets/effect/officialSepia.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialVignette",
+    "name": "暗角",
+    "type": "effect",
+    "cover": "/assets/cover/officialVignette.webp",
+    "url": "/assets/effect/officialVignette.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialFXAA",
+    "name": "快速抗锯",
+    "type": "effect",
+    "cover": "/assets/cover/officialFXAA.webp",
+    "url": "/assets/effect/officialFXAA.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSMAA",
+    "name": "形态抗锯",
+    "type": "effect",
+    "cover": "/assets/cover/officialSMAA.webp",
+    "url": "/assets/effect/officialSMAA.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSSR",
+    "name": "屏幕反射",
+    "type": "effect",
+    "cover": "/assets/cover/officialSSR.webp",
+    "url": "/assets/effect/officialSSR.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSAO",
+    "name": "环境遮蔽",
+    "type": "effect",
+    "cover": "/assets/cover/officialSAO.webp",
+    "url": "/assets/effect/officialSAO.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
     "id": "officialBokeh",
     "name": "景深",
     "type": "effect",
@@ -13,110 +101,6 @@
     "type": "effect",
     "cover": "/assets/cover/officialBloom.jpg",
     "url": "/assets/effect/officialBloom.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialSSAO",
-    "name": "屏幕遮蔽",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialSSAO.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialSAO",
-    "name": "环境遮蔽",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialSAO.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialSSR",
-    "name": "屏幕反射",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialSSR.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialSMAA",
-    "name": "形态抗锯",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialSMAA.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialFXAA",
-    "name": "快速抗锯",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialFXAA.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialLUT",
-    "name": "颜色查找",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialLUT.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialVignette",
-    "name": "暗角",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialVignette.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialFilm",
-    "name": "胶片颗粒",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialFilm.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialSepia",
-    "name": "怀旧色调",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialSepia.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialRgbShift",
-    "name": "色差",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialRgbShift.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialHalftone",
-    "name": "半色调",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialHalftone.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialGlitch",
-    "name": "故障",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialGlitch.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialAfterimage",
-    "name": "残影",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialAfterimage.js",
     "created_at": "2026-12-13 12:35:00"
   },
   {
