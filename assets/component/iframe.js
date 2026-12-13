@@ -5,22 +5,24 @@ const initParams = {
   url: "https://z2586300277.github.io",
   width: 1920,
   height: 1080,
-  contentScale: 0.03, // 原实现 mesh.scale.set(0.03, 0.03, 0.03)
-  interactive: true, // 默认可点击 / 可滚动，关闭后不拦截鼠标
+  contentScale: 0.03,
+  interactive: true,
 };
 
 const meta = {
   init: [
     { key: "url", type: "string", label: "页面地址" },
-    { key: "width", type: "number", label: "画布宽度", min: 320, max: 3840, step: 10 },
-    { key: "height", type: "number", label: "画布高度", min: 200, max: 2160, step: 10 },
-    { key: "contentScale", type: "number", label: "显示缩放", min: 0.005, max: 0.3, step: 0.001 },
+    { key: "width", type: "number", label: "画布宽度(px)", min: 320, max: 3840, step: 10 },
+    { key: "height", type: "number", label: "画布高度(px)", min: 200, max: 2160, step: 10 },
+    { key: "contentScale", type: "number", label: "显示缩放", min: 0.002, max: 0.3, step: 0.001 },
   ],
   props: [
     { key: "userData.url", type: "string", label: "页面地址" },
-    { key: "userData.width", type: "number", label: "画布宽度", min: 320, max: 3840, step: 10 },
-    { key: "userData.height", type: "number", label: "画布高度", min: 200, max: 2160, step: 10 },
-    { key: "userData.contentScale", type: "number", label: "显示缩放", min: 0.005, max: 0.3, step: 0.001 },
+    { key: "userData.width", type: "number", label: "画布宽度(px)", min: 320, max: 3840, step: 10 },
+    { key: "userData.height", type: "number", label: "画布高度(px)", min: 200, max: 2160, step: 10 },
+    { key: "userData.contentScale", type: "number", label: "显示缩放", min: 0.002, max: 0.3, step: 0.001 },
+    { key: "userData.displayWidth", type: "number", label: "实际宽(世界单位)", min: 0.1, max: 200, step: 0.1 },
+    { key: "userData.displayHeight", type: "number", label: "实际高(世界单位)", min: 0.1, max: 200, step: 0.1 },
     { key: "userData.interactive", type: "boolean", label: "允许鼠标交互" },
     { key: "reloadIframe", type: "function", label: "重新加载页面" },
   ],
@@ -36,6 +38,7 @@ const CONTAINER_STYLE = `
     0 0 60px rgba(0, 212, 255, .22),
     0 40px 90px rgba(0, 0, 0, .55);
   overflow: hidden;
+  transform-style: preserve-3d;
   font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
 `;
 
@@ -65,6 +68,12 @@ function parseSize(value, fallback) {
   return fallback;
 }
 
+function parseScale(value, fallback) {
+  const next = Number(value);
+  if (!Number.isFinite(next) || next <= 0) return fallback;
+  return Math.min(Math.max(next, 0.001), 4);
+}
+
 function hostOf(url) {
   try {
     const parsed = new URL(url);
@@ -81,17 +90,14 @@ function create(storage) {
     url: typeof storage?.url === "string" ? storage.url : init.url || "",
     width: parseSize(storage?.width ?? init.width, initParams.width),
     height: parseSize(storage?.height ?? init.height, initParams.height),
-    contentScale: (() => {
-      const value = Number(storage?.contentScale ?? init.contentScale);
-      return Number.isFinite(value) && value > 0 ? value : initParams.contentScale;
-    })(),
+    contentScale: parseScale(storage?.contentScale ?? init.contentScale, initParams.contentScale),
     interactive: storage?.interactive === undefined ? !!init.interactive : !!storage.interactive,
   };
 
   const root = new THREE.Group();
-  root.name = "iframe 页面";
+  root.name = "网页";
 
-  // ---- DOM ----
+  // ---------- DOM 画框 ----------
   const container = document.createElement("div");
   container.className = "ifr-root";
   container.style.cssText = CONTAINER_STYLE;
@@ -101,7 +107,7 @@ function create(storage) {
         <span class="ifr-dot" style="background:#febc2e;color:#febc2e"></span>
         <span class="ifr-dot" style="background:#28c840;color:#28c840"></span>
         <span class="ifr-host"></span>
-        <span class="ifr-badge">外部页面</span>
+        <span class="ifr-badge">网页</span>
       </div>
       <div class="ifr-body">
         <iframe class="ifr-frame" referrerpolicy="no-referrer"></iframe>
@@ -117,23 +123,59 @@ function create(storage) {
   const iframe = container.querySelector("iframe");
 
   const object = new CSS3DObject(container);
-  // 原实现：mesh.scale.set(0.03, 0.03, 0.03)
+  object.name = "网页内容";
   object.scale.setScalar(params.contentScale);
   root.add(object);
 
-  const state = { params, container, iframe, hostEl, empty, object, root };
+  // ---------- 包围盒 / 拾取面 ----------
+  // CSS3DObject 没有 geometry，编辑器 Box3 算出来是空盒；
+  // 这里放一块与显示尺寸严格一致的面，供包围盒、box3 辅助和射线拾取使用（不参与画面渲染）。
+  const proxyMaterial = new THREE.MeshBasicMaterial({
+    transparent: true,
+    opacity: 0,
+    depthWrite: false,
+    colorWrite: false,
+    side: THREE.DoubleSide,
+    toneMapped: false,
+  });
+  const proxy = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), proxyMaterial);
+  proxy.name = "网页包围盒";
+  proxy.userData.__iframeBounds = true;
+  root.add(proxy);
+
+  const state = { params, container, iframe, hostEl, empty, object, proxy, root };
   Object.defineProperty(root.userData, "__iframe", {
     value: state,
     enumerable: false,
     configurable: true,
   });
 
-  const applySize = () => {
-    container.style.width = `${state.params.width}px`;
-    container.style.height = `${state.params.height}px`;
-    // 画布极扁时收窄标题栏，避免挤压
-    bar.style.display = state.params.height < 200 ? "none" : "flex";
-    body.style.top = state.params.height < 200 ? "12px" : "64px";
+  // ---------- 刷新逻辑，保证 DOM 尺寸、显示缩放、包围盒三者同步 ----------
+  const applyContent = () => {
+    const { width, height } = state.params;
+    container.style.width = `${width}px`;
+    container.style.height = `${height}px`;
+    const compact = height < 200;
+    bar.style.display = compact ? "none" : "flex";
+    body.style.top = compact ? "12px" : "64px";
+  };
+
+  const applyScale = () => {
+    object.scale.setScalar(state.params.contentScale);
+  };
+
+  const applyBounds = () => {
+    const w = Math.max(0.001, state.params.width * state.params.contentScale);
+    const h = Math.max(0.001, state.params.height * state.params.contentScale);
+    proxy.scale.set(w, h, 1);
+    proxy.updateMatrixWorld(true);
+    root.updateMatrixWorld(true);
+  };
+
+  const applyLayout = () => {
+    applyContent();
+    applyScale();
+    applyBounds();
   };
 
   const applyUrl = () => {
@@ -154,19 +196,14 @@ function create(storage) {
     }
   };
 
-  const applyScale = () => {
-    object.scale.setScalar(state.params.contentScale);
-  };
-
   const applyPointer = () => {
     const value = state.params.interactive ? "auto" : "none";
     container.style.pointerEvents = value;
     iframe.style.pointerEvents = value;
-    // 交互开启时容器不参与 3D 拾取，避免编辑器选中被 iframe 吞掉
     container.style.userSelect = "none";
   };
 
-  // ---- 面板属性代理 ----
+  // ---------- 面板属性代理 ----------
   Object.defineProperty(root.userData, "url", {
     enumerable: true,
     configurable: true,
@@ -189,7 +226,7 @@ function create(storage) {
       const next = parseSize(value, state.params.width);
       if (next === state.params.width) return;
       state.params.width = next;
-      applySize();
+      applyLayout();
     },
   });
 
@@ -203,7 +240,7 @@ function create(storage) {
       const next = parseSize(value, state.params.height);
       if (next === state.params.height) return;
       state.params.height = next;
-      applySize();
+      applyLayout();
     },
   });
 
@@ -214,10 +251,39 @@ function create(storage) {
       return state.params.contentScale;
     },
     set(value) {
+      const next = parseScale(value, state.params.contentScale);
+      if (next === state.params.contentScale) return;
+      state.params.contentScale = next;
+      applyLayout();
+    },
+  });
+
+  // 世界单位尺寸：直接和包围盒 AABB 尺寸一致，方便对齐场景
+  Object.defineProperty(root.userData, "displayWidth", {
+    enumerable: true,
+    configurable: true,
+    get() {
+      return +(state.params.width * state.params.contentScale).toFixed(3);
+    },
+    set(value) {
       const next = Number(value);
       if (!Number.isFinite(next) || next <= 0) return;
-      state.params.contentScale = next;
-      applyScale();
+      state.params.contentScale = parseScale(next / state.params.width, state.params.contentScale);
+      applyLayout();
+    },
+  });
+
+  Object.defineProperty(root.userData, "displayHeight", {
+    enumerable: true,
+    configurable: true,
+    get() {
+      return +(state.params.height * state.params.contentScale).toFixed(3);
+    },
+    set(value) {
+      const next = Number(value);
+      if (!Number.isFinite(next) || next <= 0) return;
+      state.params.contentScale = parseScale(next / state.params.height, state.params.contentScale);
+      applyLayout();
     },
   });
 
@@ -233,7 +299,6 @@ function create(storage) {
     },
   });
 
-  // 面板按钮：重新加载页面
   Object.defineProperty(root, "reloadIframe", {
     value: () => {
       const url = (state.params.url || "").trim();
@@ -245,7 +310,7 @@ function create(storage) {
     configurable: true,
   });
 
-  applySize();
+  applyLayout();
   applyUrl();
   applyPointer();
 
@@ -285,8 +350,8 @@ function getStorage(root) {
 
 export default {
   id: "iframe",
-  name: "iframe 页面",
-  description: "CSS3D 网页画框：带标题栏与发光边框，可嵌入任意 URL，默认支持鼠标点击与滚动",
+  name: "网页",
+  description: "网页：CSS3D 网页画框，带标题栏与发光边框，可嵌入任意 URL；包围盒与实际显示尺寸严格一致",
   meta,
   initParams,
   create,
