@@ -1,5 +1,189 @@
 [
   {
+    "id": "grassField",
+    "name": "真实草地",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/grassField.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "monitorWidget",
+    "name": "监控组件",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/monitorWidget.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "groundSky",
+    "name": "地面天空",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/groundSky.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "css3dLabel",
+    "name": "3D 标签",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/css3dLabel.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "firework",
+    "name": "烟花",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/firework.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "css2dLink",
+    "name": "2D链接",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/css2dLink.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "musicPlayer",
+    "name": "音乐播放器",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/musicPlayer.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "skyCloud",
+    "name": "天空云",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/skyCloud.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "codeRain",
+    "name": "数字雨",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/codeRain.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "wallFence",
+    "name": "围墙",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/wallFence.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "magicCircle",
+    "name": "魔法阵",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/magicCircle.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "lightMarker",
+    "name": "亮光标记",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/lightMarker.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "panoVideo",
+    "name": "全景视频",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/panoVideo.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "radarChart",
+    "name": "雷达图",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/radarChart.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "iframe",
+    "name": "iframe 页面",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/iframe.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "steam",
+    "name": "蒸汽",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/steam.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "snow",
+    "name": "下雪",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/snow.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "warningWave",
+    "name": "警告信息",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/warningWave.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "scanGround",
+    "name": "扫光地面",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/scanGround.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "hotspot",
+    "name": "热点信息",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/hotspot.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "techParticles",
+    "name": "科技粒子",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/techParticles.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "grass",
+    "name": "草地",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/grass.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
+    "id": "fireFlame",
+    "name": "火焰",
+    "type": "component",
+    "cover": "",
+    "url": "/assets/component/fireFlame.js",
+    "created_at": "2026-12-13 14:53:00"
+  },
+  {
     "id": "officialTAA",
     "name": "时间抗锯",
     "type": "effect",
