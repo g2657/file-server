@@ -6,9 +6,9 @@ const meta = {
 
     props: [
 
-        { key: 'uniforms.offset.value', type: 'number', label: '暗角起始', min: 0, max: 3, step: 0.01 },
+        { key: 'uniforms.offset.value', type: 'number', label: '暗角起始', min: 0, max: 10, step: 0.01 },
 
-        { key: 'uniforms.darkness.value', type: 'number', label: '暗角强度', min: 0, max: 3, step: 0.01 }
+        { key: 'uniforms.darkness.value', type: 'number', label: '暗角强度', min: 0, max: 10, step: 0.01 }
 
     ]
 

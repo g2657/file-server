@@ -6,11 +6,11 @@ const meta = {
 
     props: [
 
-        { key: 'strength', type: 'number', label: '泛光强度', min: 0, max: 3, step: 0.01 },
+        { key: 'strength', type: 'number', label: '泛光强度', min: 0, max: 10, step: 0.01 },
 
-        { key: 'radius', type: 'number', label: '扩散半径', min: 0, max: 1, step: 0.01 },
+        { key: 'radius', type: 'number', label: '扩散半径', min: 0, max: 2, step: 0.01 },
 
-        { key: 'threshold', type: 'number', label: '亮度阈值', min: 0, max: 1, step: 0.01 }
+        { key: 'threshold', type: 'number', label: '亮度阈值', min: 0, max: 2, step: 0.01 }
 
     ]
 

@@ -132,11 +132,11 @@ const meta = {
 
         { key: 'uniforms.maskColor.value', type: 'color', label: '颜色' },
 
-        { key: 'uniforms.intensity.value', type: 'number', label: '强度', min: 0, max: 3, step: 0.01 },
+        { key: 'uniforms.intensity.value', type: 'number', label: '强度', min: 0, max: 10, step: 0.01 },
 
-        { key: 'uniforms.R.value', type: 'number', label: '半径', min: 0, max: 1, step: 0.01 },
+        { key: 'uniforms.R.value', type: 'number', label: '半径', min: 0, max: 5, step: 0.01 },
 
-        { key: 'uniforms.sr.value', type: 'number', label: 'sr参数', min: 0, max: 3, step: 0.01 }
+        { key: 'uniforms.sr.value', type: 'number', label: 'sr参数', min: 0, max: 10, step: 0.01 }
 
     ]
 

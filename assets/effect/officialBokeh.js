@@ -5,11 +5,11 @@ const meta = {
 
     props: [
 
-        { key: 'uniforms.focus.value', type: 'number', label: '对焦距离', min: 0.01, max: 1000, step: 0.1 },
+        { key: 'uniforms.focus.value', type: 'number', label: '对焦距离', min: 0.01, max: 5000, step: 0.1 },
 
         { key: 'uniforms.aperture.value', type: 'number', label: '光圈', min: 0, max: 10, step: 0.0001 },
 
-        { key: 'uniforms.maxblur.value', type: 'number', label: '最大模糊', min: 0, max: 0.1, step: 0.001 }
+        { key: 'uniforms.maxblur.value', type: 'number', label: '最大模糊', min: 0, max: 1, step: 0.001 }
 
     ]
 

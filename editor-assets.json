@@ -1,5 +1,37 @@
 [
   {
+    "id": "officialGTAO",
+    "name": "地面遮蔽",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialGTAO.js",
+    "created_at": "2026-12-13 13:16:00"
+  },
+  {
+    "id": "officialColor",
+    "name": "色彩调节",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialColor.js",
+    "created_at": "2026-12-13 13:16:00"
+  },
+  {
+    "id": "officialTAA",
+    "name": "时间抗锯",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialTAA.js",
+    "created_at": "2026-12-13 13:16:00"
+  },
+  {
+    "id": "officialSSAA",
+    "name": "超采样",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialSSAA.js",
+    "created_at": "2026-12-13 13:14:00"
+  },
+  {
     "id": "officialAfterimage",
     "name": "残影",
     "type": "effect",

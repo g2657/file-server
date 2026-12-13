@@ -15,11 +15,13 @@ const meta = {
 
             { label: '线条', value: 3 },
 
-            { label: '方块', value: 4 }
+            { label: '方块', value: 4 },
+
+            { label: '菱形', value: 5 }
 
         ] },
 
-        { key: 'uniforms.radius.value', type: 'number', label: '网点半径', min: 1, max: 25, step: 0.5 },
+        { key: 'uniforms.radius.value', type: 'number', label: '网点半径', min: 1, max: 100, step: 0.5 },
 
         { key: 'uniforms.rotateR.value', type: 'number', label: '红通道角度', min: 0, max: Math.PI * 2, step: 0.01 },
 
@@ -27,9 +29,9 @@ const meta = {
 
         { key: 'uniforms.rotateB.value', type: 'number', label: '蓝通道角度', min: 0, max: Math.PI * 2, step: 0.01 },
 
-        { key: 'uniforms.scatter.value', type: 'number', label: '散射强度', min: 0, max: 1, step: 0.01 },
+        { key: 'uniforms.scatter.value', type: 'number', label: '散射强度', min: 0, max: 5, step: 0.01 },
 
-        { key: 'uniforms.blending.value', type: 'number', label: '混合强度', min: 0, max: 1, step: 0.01 },
+        { key: 'uniforms.blending.value', type: 'number', label: '混合强度', min: 0, max: 5, step: 0.01 },
 
         { key: 'uniforms.blendingMode.value', type: 'select', label: '混合模式', options: [
 
@@ -39,11 +41,9 @@ const meta = {
 
             { label: '相加', value: 3 },
 
-            { label: '滤色', value: 4 },
+            { label: '变亮', value: 4 },
 
-            { label: '变暗', value: 5 },
-
-            { label: '变亮', value: 6 }
+            { label: '变暗', value: 5 }
 
         ] },
 

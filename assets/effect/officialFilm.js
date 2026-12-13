@@ -5,7 +5,7 @@ const meta = {
 
     props: [
 
-        { key: 'uniforms.intensity.value', type: 'number', label: '胶片颗粒', min: 0, max: 1, step: 0.01 },
+        { key: 'uniforms.intensity.value', type: 'number', label: '胶片颗粒', min: 0, max: 3, step: 0.01 },
 
         { key: 'uniforms.grayscale.value', type: 'boolean', label: '灰度画面' }
 

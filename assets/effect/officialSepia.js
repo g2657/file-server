@@ -6,7 +6,7 @@ const meta = {
 
     props: [
 
-        { key: 'uniforms.amount.value', type: 'number', label: '怀旧强度', min: 0, max: 1, step: 0.01 }
+        { key: 'uniforms.amount.value', type: 'number', label: '怀旧强度', min: 0, max: 2, step: 0.01 }
 
     ]
 

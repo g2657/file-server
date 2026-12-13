@@ -5,7 +5,7 @@ const meta = {
 
     props: [
 
-        { key: 'damp', type: 'number', label: '残影衰减', min: 0, max: 0.99, step: 0.01 }
+        { key: 'damp', type: 'number', label: '残影衰减', min: 0, max: 1, step: 0.001 }
 
     ]
 
@@ -41,7 +41,7 @@ export default {
 
     name: '官方残影',
 
-    description: 'AfterimagePass。damp 越大残影越长，1 会永远不消退，所以上限为 0.99',
+    description: 'AfterimagePass。damp 越大残影越长，1 会永远不消退',
 
     meta,
 

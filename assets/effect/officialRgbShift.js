@@ -6,7 +6,7 @@ const meta = {
 
     props: [
 
-        { key: 'uniforms.amount.value', type: 'number', label: '色差偏移', min: 0, max: 0.05, step: 0.0005 },
+        { key: 'uniforms.amount.value', type: 'number', label: '色差偏移', min: 0, max: 1, step: 0.001 },
 
         { key: 'uniforms.angle.value', type: 'number', label: '偏移角度', min: 0, max: Math.PI * 2, step: 0.01 }
 

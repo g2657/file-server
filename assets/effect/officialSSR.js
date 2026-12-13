@@ -24,11 +24,11 @@ const meta = {
 
         ] },
 
-        { key: 'opacity', type: 'number', label: '反射不透明度', min: 0, max: 1, step: 0.01 },
+        { key: 'opacity', type: 'number', label: '反射不透明度', min: 0, max: 2, step: 0.01 },
 
-        { key: 'maxDistance', type: 'number', label: '最大距离', min: 0, max: 500, step: 1 },
+        { key: 'maxDistance', type: 'number', label: '最大距离', min: 0, max: 5000, step: 1 },
 
-        { key: 'thickness', type: 'number', label: '表面厚度', min: 0, max: 1, step: 0.001 },
+        { key: 'thickness', type: 'number', label: '表面厚度', min: 0, max: 10, step: 0.001 },
 
         { key: 'blur', type: 'boolean', label: '模糊反射' },
 
