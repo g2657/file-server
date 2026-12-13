@@ -1,18 +1,18 @@
 [
   {
+    "id": "officialBokeh",
+    "name": "景深",
+    "type": "effect",
+    "cover": "/assets/cover/officialBokeh.webp",
+    "url": "/assets/effect/officialBokeh.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
     "id": "officialBloom",
     "name": "泛光",
     "type": "effect",
     "cover": "/assets/cover/officialBloom.jpg",
     "url": "/assets/effect/officialBloom.js",
-    "created_at": "2026-12-13 12:35:00"
-  },
-  {
-    "id": "officialBokeh",
-    "name": "景深",
-    "type": "effect",
-    "cover": "",
-    "url": "/assets/effect/officialBokeh.js",
     "created_at": "2026-12-13 12:35:00"
   },
   {
