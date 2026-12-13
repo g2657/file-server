@@ -1,7 +1,7 @@
 [
   {
     "id": "officialBloom",
-    "name": "官方泛光",
+    "name": "泛光",
     "type": "effect",
     "cover": "/assets/cover/officialBloom.jpg",
     "url": "/assets/effect/officialBloom.js",
@@ -9,7 +9,7 @@
   },
   {
     "id": "officialBokeh",
-    "name": "官方景深",
+    "name": "景深",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialBokeh.js",
@@ -17,7 +17,7 @@
   },
   {
     "id": "officialSSAO",
-    "name": "官方屏幕空间遮蔽",
+    "name": "屏幕遮蔽",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialSSAO.js",
@@ -25,7 +25,7 @@
   },
   {
     "id": "officialSAO",
-    "name": "官方环境光遮蔽",
+    "name": "环境遮蔽",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialSAO.js",
@@ -33,7 +33,7 @@
   },
   {
     "id": "officialSSR",
-    "name": "官方屏幕空间反射",
+    "name": "屏幕反射",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialSSR.js",
@@ -41,7 +41,7 @@
   },
   {
     "id": "officialSMAA",
-    "name": "官方 SMAA",
+    "name": "形态抗锯",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialSMAA.js",
@@ -49,7 +49,7 @@
   },
   {
     "id": "officialFXAA",
-    "name": "官方 FXAA",
+    "name": "快速抗锯",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialFXAA.js",
@@ -57,7 +57,7 @@
   },
   {
     "id": "officialLUT",
-    "name": "官方颜色查找表",
+    "name": "颜色查找",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialLUT.js",
@@ -65,7 +65,7 @@
   },
   {
     "id": "officialVignette",
-    "name": "官方暗角",
+    "name": "暗角",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialVignette.js",
@@ -73,7 +73,7 @@
   },
   {
     "id": "officialFilm",
-    "name": "官方胶片颗粒",
+    "name": "胶片颗粒",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialFilm.js",
@@ -81,7 +81,7 @@
   },
   {
     "id": "officialSepia",
-    "name": "官方怀旧色调",
+    "name": "怀旧色调",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialSepia.js",
@@ -89,7 +89,7 @@
   },
   {
     "id": "officialRgbShift",
-    "name": "官方 RGB 色差",
+    "name": "色差",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialRgbShift.js",
@@ -97,7 +97,7 @@
   },
   {
     "id": "officialHalftone",
-    "name": "官方半色调",
+    "name": "半色调",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialHalftone.js",
@@ -105,7 +105,7 @@
   },
   {
     "id": "officialGlitch",
-    "name": "官方故障",
+    "name": "故障",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialGlitch.js",
@@ -113,7 +113,7 @@
   },
   {
     "id": "officialAfterimage",
-    "name": "官方残影",
+    "name": "残影",
     "type": "effect",
     "cover": "",
     "url": "/assets/effect/officialAfterimage.js",
