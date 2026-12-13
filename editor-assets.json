@@ -1,5 +1,125 @@
 [
   {
+    "id": "officialBloom",
+    "name": "官方泛光",
+    "type": "effect",
+    "cover": "/assets/cover/officialBloom.jpg",
+    "url": "/assets/effect/officialBloom.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialBokeh",
+    "name": "官方景深",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialBokeh.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSSAO",
+    "name": "官方屏幕空间遮蔽",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialSSAO.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSAO",
+    "name": "官方环境光遮蔽",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialSAO.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSSR",
+    "name": "官方屏幕空间反射",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialSSR.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSMAA",
+    "name": "官方 SMAA",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialSMAA.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialFXAA",
+    "name": "官方 FXAA",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialFXAA.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialLUT",
+    "name": "官方颜色查找表",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialLUT.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialVignette",
+    "name": "官方暗角",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialVignette.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialFilm",
+    "name": "官方胶片颗粒",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialFilm.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialSepia",
+    "name": "官方怀旧色调",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialSepia.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialRgbShift",
+    "name": "官方 RGB 色差",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialRgbShift.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialHalftone",
+    "name": "官方半色调",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialHalftone.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialGlitch",
+    "name": "官方故障",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialGlitch.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
+    "id": "officialAfterimage",
+    "name": "官方残影",
+    "type": "effect",
+    "cover": "",
+    "url": "/assets/effect/officialAfterimage.js",
+    "created_at": "2026-12-13 12:35:00"
+  },
+  {
     "id": "sushe",
     "name": "宿舍",
     "type": "model",
@@ -220,14 +340,6 @@
     "cover": "/assets/cover/screenPass.jpg",
     "url": "/assets/effect/screenPass.js",
     "created_at": "2026-12-07 14:41:16"
-  },
-  {
-    "id": "fanguang",
-    "name": "泛光通道",
-    "type": "effect",
-    "cover": "/assets/cover/fanguang.jpg",
-    "url": "/assets/effect/fanguang.js",
-    "created_at": "2026-12-07 14:41:41"
   },
   {
     "id": "cameraFrame",
